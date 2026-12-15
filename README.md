@@ -161,10 +161,10 @@
 <table>
 
 <tr><th colspan="2" width="1200" align="center">🐱 My GitHub Data</th></tr>
-<tr><td width="400" align="left">&nbsp;📦&nbsp;Used&nbsp;in&nbsp;GitHub's&nbsp;Storage</td><td width="400" align="center">81.7&nbsp;kB</td></tr>
-<tr><td width="400" align="left">&nbsp;🏆&nbsp;Contributions&nbsp;in&nbsp;the&nbsp;Year</td><td width="400" align="center">723</td></tr>
+<tr><td width="400" align="left">&nbsp;📦&nbsp;Used&nbsp;in&nbsp;GitHub's&nbsp;Storage</td><td width="400" align="center">81.8&nbsp;kB</td></tr>
+<tr><td width="400" align="left">&nbsp;🏆&nbsp;Contributions&nbsp;in&nbsp;the&nbsp;Year</td><td width="400" align="center">727</td></tr>
 <tr><td width="400" align="left">&nbsp;📜&nbsp;Public&nbsp;Repositories</td><td width="400" align="center">5</td></tr>
-<tr><td width="400" align="left">&nbsp;🔑&nbsp;Private&nbsp;Repositories</td><td width="400" align="center">22</td></tr>
+<tr><td width="400" align="left">&nbsp;🔑&nbsp;Private&nbsp;Repositories</td><td width="400" align="center">23</td></tr>
 
 </table>
 </div>
@@ -212,37 +212,37 @@
 <div align="center">
 <table>
 
-<tr><th colspan="3" align="center">📝 I Mostly Code in Go</th></tr>
+<tr><th colspan="3" align="center">📝 I Mostly Code in Python</th></tr>
 <tr><th width="400" align="center">Language</th><th width="400" align="center">Repository</th><th width="400" align="center">Progress</th></tr>
 
 <tr>
 <td width="400" align="center"><img src="https://icon-mj.vercel.app/icon/file/python?size=20" valign="middle"/>&nbsp;Python</td>
-<td width="400" align="center">5&nbsp;repos</td>
-<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/20.83"/><img src="https://markdown-progress-vercel.vercel.app/20.83?d" alt="20.83%" width="220" height="20" valign="middle"/></picture></td>
+<td width="400" align="center">6&nbsp;repos</td>
+<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/24.00"/><img src="https://markdown-progress-vercel.vercel.app/24.00?d" alt="24.00%" width="220" height="20" valign="middle"/></picture></td>
 </tr>
 
 <tr>
 <td width="400" align="center"><img src="https://icon-mj.vercel.app/icon/file/shell?size=20" valign="middle"/>&nbsp;Shell</td>
 <td width="400" align="center">3&nbsp;repos</td>
-<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/12.50"/><img src="https://markdown-progress-vercel.vercel.app/12.50?d" alt="12.50%" width="220" height="20" valign="middle"/></picture></td>
+<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/12.00"/><img src="https://markdown-progress-vercel.vercel.app/12.00?d" alt="12.00%" width="220" height="20" valign="middle"/></picture></td>
 </tr>
 
 <tr>
 <td width="400" align="center"><img src="https://icon-mj.vercel.app/icon/file/kotlin?size=20" valign="middle"/>&nbsp;Kotlin</td>
 <td width="400" align="center">1&nbsp;repo</td>
-<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/4.17"/><img src="https://markdown-progress-vercel.vercel.app/4.17?d" alt="4.17%" width="220" height="20" valign="middle"/></picture></td>
+<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/4.00"/><img src="https://markdown-progress-vercel.vercel.app/4.00?d" alt="4.00%" width="220" height="20" valign="middle"/></picture></td>
 </tr>
 
 <tr>
 <td width="400" align="center"><img src="https://icon-mj.vercel.app/icon/file/java?size=20" valign="middle"/>&nbsp;Java</td>
 <td width="400" align="center">1&nbsp;repo</td>
-<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/4.17"/><img src="https://markdown-progress-vercel.vercel.app/4.17?d" alt="4.17%" width="220" height="20" valign="middle"/></picture></td>
+<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/4.00"/><img src="https://markdown-progress-vercel.vercel.app/4.00?d" alt="4.00%" width="220" height="20" valign="middle"/></picture></td>
 </tr>
 
 <tr>
 <td width="400" align="center"><img src="https://icon-mj.vercel.app/icon/file/c?size=20" valign="middle"/>&nbsp;C</td>
 <td width="400" align="center">1&nbsp;repo</td>
-<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/4.17"/><img src="https://markdown-progress-vercel.vercel.app/4.17?d" alt="4.17%" width="220" height="20" valign="middle"/></picture></td>
+<td width="400" align="center"><picture><source media="(max-width: 768px)" srcset="https://markdown-progress-vercel.vercel.app/4.00"/><img src="https://markdown-progress-vercel.vercel.app/4.00?d" alt="4.00%" width="220" height="20" valign="middle"/></picture></td>
 </tr>
 
 </table>
@@ -250,7 +250,7 @@
 
 <div align="center">
 
-Last Updated on 14/12/2026 19:08:44 UTC
+Last Updated on 16/12/2026 00:57:46 UTC
 &nbsp;&nbsp;&#8226;&nbsp;&nbsp;
 This README updates automatically via
 <a href="https://github.com/apps/github-actions" target="_blank"><img src="https://icon-mj.vercel.app/icon/social/github?size=20" width="18" valign="middle"/></a>
